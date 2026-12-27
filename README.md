@@ -143,17 +143,15 @@ Dedicated to designing deterministic, low-latency network topologies, dynamic ro
 
 ### GitHub Telemetry
 
-<div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=arpwk&show_icons=true&hide_border=true&bg_color=05060f&title_color=ec4899&icon_color=06b6d4&text_color=e2e8f0&ring_color=8b5cf6" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpwk&layout=compact&hide_border=true&bg_color=05060f&title_color=ec4899&text_color=e2e8f0" alt="Top Languages" />
-</div>
+<p align="center">
+  <img src="https://img.shields.io/github/followers/arpwk?label=Followers&style=for-the-badge&color=ec4899&labelColor=05060f&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/arpwk?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&color=8b5cf6&labelColor=05060f&logo=github" alt="Total Stars" />
+  <img src="https://img.shields.io/github/repos/arpwk?label=Public%20Repos&style=for-the-badge&color=06b6d4&labelColor=05060f&logo=github" alt="Public Repos" />
+  <img src="https://img.shields.io/github/commit-activity/y/arpwk/arpwk?label=Activity&style=for-the-badge&color=10b981&labelColor=05060f&logo=git" alt="Activity" />
+</p>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=arpwk&hide_border=true&background=05060f&ring=ec4899&fire=06b6d4&currStreakLabel=a855f7&sideLabels=e2e8f0&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arpwk&bg_color=05060f&color=e2e8f0&line=8b5cf6&point=ec4899&area=true&area_color=06b6d4&hide_border=true" width="100%" alt="Contribution Activity Graph" />
 </div>
 
 ---
